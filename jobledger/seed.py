@@ -144,7 +144,7 @@ def _seed_work_order(
         (ws, created, wo["wo_number"], sites[wo["site_key"]], assets[wo["asset_key"]], wo["trade"],
          wo["description"], wo["urgency"], status, bool(safety), ["SAFE-01"] if safety else [],
          wo["nte_cents"], effective_nte, vendors[wo["vendor_key"]] if wo["vendor_key"] else None,
-         created.date() if wo.get("dispatch") else None, fk, last_event_id),
+         created.date() if wo.get("dispatch") or wo.get("pending_proposal") else None, fk, last_event_id),
     ).fetchone()
     assert wo_id is not None
     wid: UUID = wo_id[0]

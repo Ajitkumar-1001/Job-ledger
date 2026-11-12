@@ -260,13 +260,24 @@ GRANT SELECT ON actors, sites, assets, vendors, compliance_documents, rate_cards
 GRANT INSERT, SELECT ON actors, sites, assets, vendors, compliance_documents, rate_cards TO jl_seeder;
 GRANT SELECT ON work_orders, proposals, commits, change_orders TO jl_app, jl_maint;
 GRANT INSERT, SELECT ON work_orders, proposals, commits, change_orders TO jl_seeder;
-GRANT UPDATE (status, last_event_id) ON work_orders TO jl_seeder;
 GRANT INSERT, SELECT ON documents TO jl_app, jl_seeder;
 GRANT SELECT, DELETE ON documents TO jl_maint;
 GRANT INSERT, SELECT ON decision_events TO jl_app, jl_seeder;
 GRANT SELECT, DELETE ON decision_events TO jl_maint;
 GRANT SELECT ON ledger_heads TO jl_app, jl_seeder, jl_maint;
 GRANT DELETE ON actors, sites, assets, vendors, compliance_documents, rate_cards, work_orders, proposals, commits, change_orders, ledger_heads TO jl_maint;
+
+-- workspaces.status moves SEEDING -> READY only (§8.2)
+CREATE FUNCTION trg_fn_workspace_status() RETURNS trigger
+LANGUAGE plpgsql AS $$
+BEGIN
+  IF NOT (OLD.status = 'SEEDING' AND NEW.status = 'READY') THEN
+    RAISE EXCEPTION 'WORKSPACE_STATUS_INVALID' USING DETAIL = format('%s -> %s', OLD.status, NEW.status);
+  END IF;
+  RETURN NEW;
+END $$;
+CREATE TRIGGER trg_workspace_status BEFORE UPDATE OF status ON workspaces
+  FOR EACH ROW EXECUTE FUNCTION trg_fn_workspace_status();
 
 -- ---------- workspace read for jl_app ----------
 CREATE FUNCTION jl_workspace_get(p_id uuid) RETURNS workspaces

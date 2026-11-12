@@ -47,3 +47,11 @@ def test_cross_workspace_invisible(seeded_workspace: UUID, caplog: pytest.LogCap
     # and through its own path it is found
     ok = TestClient(app).get(f"/api/v1/workspaces/{w2}/work-orders/{w2_work_order}")
     assert ok.status_code == 200 and ok.json()["id"] == str(w2_work_order)
+
+
+def test_unmatched_route_logs_no_workspace_id(seeded_workspace: UUID, caplog: pytest.LogCaptureFixture) -> None:
+    caplog.set_level(logging.INFO, logger="jobledger")
+    resp = TestClient(app).get(f"/api/v1/workspaces/{seeded_workspace}/no-such-route")
+    assert resp.status_code == 404
+    lines = [r.getMessage() for r in caplog.records if r.name == "jobledger"]
+    assert lines and all(str(seeded_workspace) not in line for line in lines)

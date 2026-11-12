@@ -5,6 +5,7 @@ from __future__ import annotations
 from uuid import UUID
 
 import psycopg
+import pytest
 
 from jobledger.ledger.verify import consistency, verify
 
@@ -20,3 +21,28 @@ def test_seed(seeded_workspace: UUID, app_conn: psycopg.Connection) -> None:
     for (wo_id,) in app_conn.execute("SELECT id FROM work_orders").fetchall():
         assert verify(app_conn, wo_id)["status"] == "VALID", wo_id
         assert consistency(app_conn, wo_id)["status"] == "CONSISTENT", wo_id
+
+
+def test_failed_seed_leaves_no_workspace(monkeypatch: pytest.MonkeyPatch) -> None:
+    """One transaction (FR-061, F-12): a failure mid-seed leaves no workspace row."""
+    import jobledger.seed as seed_mod
+    from tests.conftest import connect
+
+    with connect("owner") as owner:
+        before = owner.execute("SELECT count(*) FROM workspaces").fetchone()
+
+    calls = {"n": 0}
+    real = seed_mod._seed_work_order
+
+    def boom(*args: object, **kwargs: object) -> None:
+        calls["n"] += 1
+        if calls["n"] == 3:
+            raise RuntimeError("injected seed failure")
+        real(*args, **kwargs)  # type: ignore[arg-type]
+
+    monkeypatch.setattr(seed_mod, "_seed_work_order", boom)
+    with connect("seeder") as conn, pytest.raises(RuntimeError, match="injected"), conn.transaction():
+        seed_mod.seed(conn)
+    with connect("owner") as owner:
+        assert owner.execute("SELECT count(*) FROM workspaces").fetchone() == before
+        assert owner.execute("SELECT count(*) FROM workspaces WHERE status = 'SEEDING'").fetchone() == (0,)
