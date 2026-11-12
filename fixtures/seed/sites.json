@@ -1,0 +1,26 @@
+[
+ {
+  "site_key": "SITE-RST",
+  "name": "Harbor Street Bistro",
+  "lat_e6": 41881000,
+  "lon_e6": -87630000,
+  "site_phone_e164": "+15555550103",
+  "access_note": null
+ },
+ {
+  "site_key": "SITE-FIT",
+  "name": "Northgate Fitness Club",
+  "lat_e6": 41950000,
+  "lon_e6": -87660000,
+  "site_phone_e164": "+15555550101",
+  "access_note": "Rooftop access requires the front-desk key."
+ },
+ {
+  "site_key": "SITE-SNR",
+  "name": "Maple Grove Senior Residence",
+  "lat_e6": 41900000,
+  "lon_e6": -87700000,
+  "site_phone_e164": "+15555550102",
+  "access_note": null
+ }
+]

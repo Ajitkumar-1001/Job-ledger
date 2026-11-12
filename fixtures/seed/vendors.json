@@ -1,0 +1,57 @@
+[
+ {
+  "vendor_key": "V1",
+  "name": "Arctic Line Mechanical",
+  "trades": [
+   "HVAC"
+  ],
+  "preferred": true,
+  "performance_score": 92
+ },
+ {
+  "vendor_key": "V2",
+  "name": "Summit Climate Services",
+  "trades": [
+   "HVAC"
+  ],
+  "preferred": true,
+  "performance_score": 88
+ },
+ {
+  "vendor_key": "V3",
+  "name": "Brightwire Electric",
+  "trades": [
+   "ELECTRICAL"
+  ],
+  "preferred": true,
+  "performance_score": 90
+ },
+ {
+  "vendor_key": "V4",
+  "name": "ClearFlow Plumbing",
+  "trades": [
+   "PLUMBING"
+  ],
+  "preferred": true,
+  "performance_score": 85
+ },
+ {
+  "vendor_key": "V5",
+  "name": "Keystone Facility Repair",
+  "trades": [
+   "HVAC",
+   "PLUMBING"
+  ],
+  "preferred": false,
+  "performance_score": 70
+ },
+ {
+  "vendor_key": "V6",
+  "name": "Delta Electrical Contractors",
+  "trades": [
+   "ELECTRICAL"
+  ],
+  "preferred": false,
+  "performance_score": 75
+ }
+]

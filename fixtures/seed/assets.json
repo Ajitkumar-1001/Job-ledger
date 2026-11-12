@@ -1,0 +1,68 @@
+[
+ {
+  "site_key": "SITE-RST",
+  "asset_key": "A-RST-WIC1",
+  "name": "Walk-in Cooler #1",
+  "trade": "HVAC"
+ },
+ {
+  "site_key": "SITE-RST",
+  "asset_key": "A-RST-WIC2",
+  "name": "Walk-in Cooler #2",
+  "trade": "HVAC"
+ },
+ {
+  "site_key": "SITE-RST",
+  "asset_key": "A-RST-DISH",
+  "name": "Dish Machine",
+  "trade": "PLUMBING"
+ },
+ {
+  "site_key": "SITE-RST",
+  "asset_key": "A-RST-PNL",
+  "name": "Main Electrical Panel",
+  "trade": "ELECTRICAL"
+ },
+ {
+  "site_key": "SITE-FIT",
+  "asset_key": "A-FIT-RTU1",
+  "name": "Rooftop Unit RTU-1",
+  "trade": "HVAC"
+ },
+ {
+  "site_key": "SITE-FIT",
+  "asset_key": "A-FIT-WH",
+  "name": "Locker Room Water Heater",
+  "trade": "PLUMBING"
+ },
+ {
+  "site_key": "SITE-FIT",
+  "asset_key": "A-FIT-LP2",
+  "name": "Lighting Panel LP-2",
+  "trade": "ELECTRICAL"
+ },
+ {
+  "site_key": "SITE-SNR",
+  "asset_key": "A-SNR-B1",
+  "name": "Boiler B-1",
+  "trade": "HVAC"
+ },
+ {
+  "site_key": "SITE-SNR",
+  "asset_key": "A-SNR-SINK",
+  "name": "Kitchen Sink Drain",
+  "trade": "PLUMBING"
+ },
+ {
+  "site_key": "SITE-SNR",
+  "asset_key": "A-SNR-ATS",
+  "name": "Generator Transfer Switch",
+  "trade": "ELECTRICAL"
+ },
+ {
+  "site_key": "SITE-SNR",
+  "asset_key": "A-SNR-AHU",
+  "name": "Air Handler AHU-2",
+  "trade": "HVAC"
+ }
+]

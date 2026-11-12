@@ -1,0 +1,32 @@
+[
+ {
+  "actor_key": "ACT-SM",
+  "display_name": "Sam Ortiz",
+  "role": "site_manager"
+ },
+ {
+  "actor_key": "ACT-RM",
+  "display_name": "Rina Patel",
+  "role": "regional_manager"
+ },
+ {
+  "actor_key": "ACT-DF",
+  "display_name": "Dana Kim",
+  "role": "director_facilities"
+ },
+ {
+  "actor_key": "ACT-CFO",
+  "display_name": "Chris Mbeki",
+  "role": "cfo"
+ },
+ {
+  "actor_key": "ACT-CO",
+  "display_name": "Lee Novak",
+  "role": "compliance_officer"
+ },
+ {
+  "actor_key": "ACT-AP",
+  "display_name": "Ari Cohen",
+  "role": "ap_reviewer"
+ }
+]
