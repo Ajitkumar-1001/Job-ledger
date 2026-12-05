@@ -1,0 +1,22 @@
+{
+ "fixture_key": "WO-P1",
+ "wo_number": "WO-0013",
+ "site_key": "SITE-FIT",
+ "asset_key": "A-FIT-WH",
+ "trade": "PLUMBING",
+ "description": "Locker room water heater not producing hot water",
+ "urgency": "URGENT",
+ "status": "OPEN",
+ "nte_cents": 50000,
+ "vendor_key": null,
+ "created_at": {
+  "day_offset": 0,
+  "time": "00:00"
+ },
+ "pending_proposal": {
+  "vendor_key": "V4",
+  "amount_cents": 50000,
+  "required_role": "site_manager"
+ },
+ "documents": []
+}

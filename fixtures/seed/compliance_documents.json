@@ -1,0 +1,93 @@
+[
+ {
+  "vendor_key": "V1",
+  "kind": "COI",
+  "trade": null,
+  "document_number": "COI-V1-2026",
+  "expires_on_day_offset": -7
+ },
+ {
+  "vendor_key": "V1",
+  "kind": "LICENSE",
+  "trade": "HVAC",
+  "document_number": "LIC-HVAC-V1",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V2",
+  "kind": "COI",
+  "trade": null,
+  "document_number": "COI-V2-2026",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V2",
+  "kind": "LICENSE",
+  "trade": "HVAC",
+  "document_number": "LIC-HVAC-V2",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V3",
+  "kind": "COI",
+  "trade": null,
+  "document_number": "COI-V3-2026",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V3",
+  "kind": "LICENSE",
+  "trade": "ELECTRICAL",
+  "document_number": "LIC-ELEC-V3",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V4",
+  "kind": "COI",
+  "trade": null,
+  "document_number": "COI-V4-2026",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V4",
+  "kind": "LICENSE",
+  "trade": "PLUMBING",
+  "document_number": "LIC-PLMB-V4",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V5",
+  "kind": "COI",
+  "trade": null,
+  "document_number": "COI-V5-2026",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V5",
+  "kind": "LICENSE",
+  "trade": "HVAC",
+  "document_number": "LIC-HVAC-V5",
+  "expires_on_day_offset": -30
+ },
+ {
+  "vendor_key": "V5",
+  "kind": "LICENSE",
+  "trade": "PLUMBING",
+  "document_number": "LIC-PLMB-V5",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V6",
+  "kind": "COI",
+  "trade": null,
+  "document_number": "COI-V6-2026",
+  "expires_on_day_offset": 365
+ },
+ {
+  "vendor_key": "V6",
+  "kind": "LICENSE",
+  "trade": "ELECTRICAL",
+  "document_number": "LIC-ELEC-V6",
+  "expires_on_day_offset": 365
+ }
+]

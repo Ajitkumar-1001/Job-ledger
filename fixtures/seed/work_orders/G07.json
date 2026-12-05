@@ -1,0 +1,205 @@
+{
+ "fixture_key": "G07",
+ "wo_number": "WO-0007",
+ "site_key": "SITE-RST",
+ "asset_key": "A-RST-WIC2",
+ "trade": "HVAC",
+ "description": "Walk-in Cooler #2 not holding temperature; product at risk.",
+ "urgency": "URGENT",
+ "status": "CLOSED",
+ "nte_cents": 75000,
+ "vendor_key": "V2",
+ "created_at": {
+  "day_offset": -3,
+  "time": "07:30"
+ },
+ "dispatch": {
+  "actor_key": "ACT-SM",
+  "amount_cents": 75000,
+  "approved_at": {
+   "day_offset": -3,
+   "time": "08:00"
+  },
+  "proposed_at": {
+   "day_offset": -3,
+   "time": "07:50"
+  }
+ },
+ "change_order": null,
+ "documents": [
+  {
+   "kind": "ESTIMATE",
+   "version": 1,
+   "fixture_key": "EST-612",
+   "received_at": {
+    "day_offset": -3,
+    "time": "07:45"
+   },
+   "body": {
+    "vendor_key": "V2",
+    "estimate_number": "EST-612",
+    "lines": [
+     {
+      "line_key": "E1",
+      "description": "Trip charge $89.00",
+      "kind": "TRIP",
+      "quantity_centi": 100,
+      "unit_price_cents": 8900,
+      "unit_cost_cents": null,
+      "amount_cents": 8900
+     },
+     {
+      "line_key": "E2",
+      "description": "Diagnose walk-in cooler, 1.5 hr @ $115.00",
+      "kind": "LABOR",
+      "quantity_centi": 150,
+      "unit_price_cents": 11500,
+      "unit_cost_cents": null,
+      "amount_cents": 17250
+     },
+     {
+      "line_key": "E3",
+      "description": "Replace start capacitor 45/5 µF, $68.00",
+      "kind": "PART",
+      "quantity_centi": 100,
+      "unit_price_cents": 6800,
+      "unit_cost_cents": 5700,
+      "amount_cents": 6800
+     },
+     {
+      "line_key": "E4",
+      "description": "Refrigerant R-404A, 2 lb @ $55.00",
+      "kind": "MATERIAL",
+      "quantity_centi": 200,
+      "unit_price_cents": 5500,
+      "unit_cost_cents": 4800,
+      "amount_cents": 11000
+     },
+     {
+      "line_key": "E5",
+      "description": "Repair labor, 1.5 hr @ $115.00",
+      "kind": "LABOR",
+      "quantity_centi": 150,
+      "unit_price_cents": 11500,
+      "unit_cost_cents": null,
+      "amount_cents": 17250
+     }
+    ],
+    "total_cents": 61200
+   }
+  },
+  {
+   "kind": "CHECK_EVENT",
+   "version": 1,
+   "fixture_key": "CHECK_IN-1",
+   "received_at": {
+    "day_offset": -3,
+    "time": "14:00"
+   },
+   "body": {
+    "type": "CHECK_IN",
+    "source": "GPS",
+    "visit_key": "V1",
+    "occurred_at": {
+     "day_offset": -3,
+     "time": "14:00"
+    },
+    "lat_e6": 41881200,
+    "lon_e6": -87630000
+   }
+  },
+  {
+   "kind": "PHOTO",
+   "version": 1,
+   "fixture_key": "PHOTO-before",
+   "received_at": {
+    "day_offset": -3,
+    "time": "14:05"
+   },
+   "body": {
+    "tag": "before",
+    "taken_at": {
+     "day_offset": -3,
+     "time": "14:05"
+    },
+    "filename": "before.jpg"
+   }
+  },
+  {
+   "kind": "TECHNICIAN_REPORT",
+   "version": 1,
+   "fixture_key": "REPORT",
+   "received_at": {
+    "day_offset": -3,
+    "time": "16:35"
+   },
+   "body": {
+    "text": "Replaced start capacitor and recharged R-404A. Cooler holding 36F at departure. Work complete.",
+    "technician_name": "Jordan Lee"
+   }
+  },
+  {
+   "kind": "INVOICE",
+   "version": 1,
+   "fixture_key": "INV-2207",
+   "received_at": {
+    "day_offset": -2,
+    "time": "09:00"
+   },
+   "body": {
+    "vendor_key": "V2",
+    "invoice_number": "INV-2207",
+    "total_cents": 61200,
+    "lines": [
+     {
+      "line_key": "I1",
+      "description": "Trip charge $89.00",
+      "kind": "TRIP",
+      "quantity_centi": 100,
+      "unit_price_cents": 8900,
+      "unit_cost_cents": null,
+      "amount_cents": 8900
+     },
+     {
+      "line_key": "I2",
+      "description": "Diagnose walk-in cooler, 1.5 hr @ $115.00",
+      "kind": "LABOR",
+      "quantity_centi": 150,
+      "unit_price_cents": 11500,
+      "unit_cost_cents": null,
+      "amount_cents": 17250
+     },
+     {
+      "line_key": "I3",
+      "description": "Replace start capacitor 45/5 µF, $68.00",
+      "kind": "PART",
+      "quantity_centi": 100,
+      "unit_price_cents": 6800,
+      "unit_cost_cents": 5700,
+      "amount_cents": 6800
+     },
+     {
+      "line_key": "I4",
+      "description": "Refrigerant R-404A, 2 lb @ $55.00",
+      "kind": "MATERIAL",
+      "quantity_centi": 200,
+      "unit_price_cents": 5500,
+      "unit_cost_cents": 4800,
+      "amount_cents": 11000
+     },
+     {
+      "line_key": "I5",
+      "description": "Repair labor, 1.5 hr @ $115.00",
+      "kind": "LABOR",
+      "quantity_centi": 150,
+      "unit_price_cents": 11500,
+      "unit_cost_cents": null,
+      "amount_cents": 17250
+     }
+    ],
+    "notes": "",
+    "attachment": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "vendor_key": "V1",
+  "labor_rate_cents_per_hour": 11500,
+  "trip_charge_cents": 8900,
+  "materials_markup_cap_bp": 2000
+ },
+ {
+  "vendor_key": "V2",
+  "labor_rate_cents_per_hour": 11500,
+  "trip_charge_cents": 8900,
+  "materials_markup_cap_bp": 2000
+ },
+ {
+  "vendor_key": "V3",
+  "labor_rate_cents_per_hour": 12500,
+  "trip_charge_cents": 9500,
+  "materials_markup_cap_bp": 1500
+ },
+ {
+  "vendor_key": "V4",
+  "labor_rate_cents_per_hour": 10500,
+  "trip_charge_cents": 7500,
+  "materials_markup_cap_bp": 2000
+ },
+ {
+  "vendor_key": "V5",
+  "labor_rate_cents_per_hour": 11000,
+  "trip_charge_cents": 8500,
+  "materials_markup_cap_bp": 2000
+ },
+ {
+  "vendor_key": "V6",
+  "labor_rate_cents_per_hour": 12000,
+  "trip_charge_cents": 9000,
+  "materials_markup_cap_bp": 1500
+ }
+]
