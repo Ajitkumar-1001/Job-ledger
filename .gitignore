@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+# The docs vault and tool state stay out of the repository.
+docs/
+.claude-flow/
+.cursor/
